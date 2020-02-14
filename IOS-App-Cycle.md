@@ -1,0 +1,1 @@
+https://velog.io/@naroti/iOS-App-Life-Cycle-wlk3efvequ
